@@ -27,8 +27,8 @@ I'm looking for **Data Analyst, BI Analyst and Junior Data Engineer** roles.
 
 ### 📈 Currently
 
-- Studying for **Microsoft PL-300 (Power BI Data Analyst)**
 - Building my AWS data pipeline project
+- Studying a Master of Research
 
 ### 📫 Contact
 
